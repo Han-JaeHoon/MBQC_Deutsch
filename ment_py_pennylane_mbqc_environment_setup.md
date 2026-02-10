@@ -28,8 +28,8 @@ MentPy는 최신 Python / NumPy / PennyLane 환경과 **호환되지 않습니�
 ## 3. 가상환경 생성
 
 ```bash
-python3.10 -m venv venv_mbqc
-source venv_mbqc/bin/activate
+python3.10 -m venv venv_mentpy
+source venv_mentpy/bin/activate
 ```
 
 확인:

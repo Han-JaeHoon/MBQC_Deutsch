@@ -1,4 +1,4 @@
-gpt_mentpy/
+venv_mentpy/
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
